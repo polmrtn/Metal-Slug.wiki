@@ -1,2 +1,2 @@
-![fortnite](https://upload.wikimedia.org/wikipedia/commons/f/f6/Benjamin_Netanyahu%2C_February_2023_%283x4_cropped%29.jpg)
+![fortnite](https://data.xxlgamer.com/products/4588/rawLPFbeCvSKz5-medium.png)
 # Fortnite
