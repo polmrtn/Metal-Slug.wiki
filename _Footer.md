@@ -1,2 +1,2 @@
-![fortnite](https://www.eleconomista.es/infraestructuras-servicios/noticias/13778201/02/26/netanyahu-anuncia-que-israel-construira-dos-aeropuertos-ante-la-creciente-demanda-de-turistas.html)
+![fortnite](https://upload.wikimedia.org/wikipedia/commons/f/f6/Benjamin_Netanyahu%2C_February_2023_%283x4_cropped%29.jpg)
 # Fortnite
