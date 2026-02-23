@@ -1,1 +1,1 @@
-## Metal Slug
+Metal Slug
