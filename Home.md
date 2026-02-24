@@ -1,15 +1,11 @@
 # Metal Slug  
 ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/Metal_Slug_arcade_flyer.jpg)  
 
-Metal Slug is a 1996 run and gun video game developed by Nazca Corporation and originally released by SNK for the Neo Geo MVS arcade system. Set in 2028, the game follows Peregrine Falcon Strike Force soldiers Marco Rossi and Tarma Roving as they seek to overthrow a coup d'état by the Rebel Army, led by Donald Morden.  
+Metal Slug is a 1996 run and gun video game developed by Nazca Corporation and SNK for the Neo Geo MVS arcade system. Set in the year 2028, it follows Marco Rossi, a soldier from the Peregrine Falcon Strike Force, on a mission to put down a coup d'état led by Donald Morden and his Rebel Army.
 
-sdfsdf  
-
+Gameplay takes you through side-scrolling stages filled with relentless enemy forces. You'll shoot your way forward, toss grenades, and rely on quick reflexes to dodge incoming fire. Along the way, rescued hostages provide weapon upgrades and power-ups to help you survive. From time to time, you can take control of vehicles such as the tank or submarine, turning the battlefield into a non-stop explosion-heavy warzone.
 
 ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/metalslugpicture.png) 
-
-
-
 
 ## MEMBERS  
 _Filip Patyk_   
