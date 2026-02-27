@@ -18,11 +18,15 @@ What makes Contra special is its fast action and high difficulty. You can die in
 ***
 
 # HISTORY OF THE GAME  
-Metal Slug is an arcade videogame published and developed by Nazca Corporation, before merging with SNK in 1996 a little after the release. Nazca corporation was formed in 1994 by a group of former Irem employees after the shutdown of its videogame division. Kawai and Takashi Nishiyama served as chief development manager and producer respectively.   
-
-The game was released in April 1996 originally for the Neo Geo MVS arcade system, and for the Neo Geo AES a month later. In August 1997, Sega Saturn and PlayStation version were developed and released only in Japan. In 2006, along its arcade sequels were released as part of Metal Slug Anthology for the Wii, Playstation Portable, PC in 2009(as Metal Slug Collection PC) as well as Playstation 4 in 2020.  
+**_Metal Slug_** is an arcade videogame published and developed by **Nazca Corporation**, before merging with **SNK** in 1996 a little after the release. Nazca Corporation was formed in 1994 by a group of former Irem employees after the shutdown of its videogame division. Kawai and Takashi Nishiyama served as chief development manager and producer respectively.  
+  
+  
+![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/SNK%20(1).png)  
+  
+  
+The game was released in April 1996 originally for the **Neo Geo MVS** arcade system, and for the **Neo Geo AES** a month later. In August 1997, Sega Saturn and PlayStation version were developed and released only in Japan. In 2006, along its arcade sequels were released as part of Metal Slug Anthology for the Wii, Playstation Portable, PC in 2009(as Metal Slug Collection PC) as well as Playstation 4 in 2020.  
 
 _Neo Geo MVS_ ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/Neo_Geo_full_on%20(1).png)  
 _Neo Geo AES_ ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/Neo-Geo-AES-FL.png)  
 
-
+**Metal Slug: Super Vehicle-001** was a massive success when it launched in 1996. Its incredible hand-drawn animation and addictive gameplay surprised everyone and quickly made it an arcade classic. People lined up to play it, and that success pushed SNK to turn it into a full franchise. This led to sequels like Metal Slug 2, X, and finally Metal Slug 3, which is widely considered the best entry in the series due to its creativity, variety, and epic moments. But after that point, the original development team was no longer involved. The later sequels lost their spark, and over time, the series faded from the spotlight for most gamers.
