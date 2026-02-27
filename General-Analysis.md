@@ -1,1 +1,4 @@
-e
+## GENRE  
+A Run and Gun is a fast-paced type of shooter where the main idea is "keep moving and keep shooting." Unlike tactical shooters where you hide behind cover, or platformers where you carefully time your jumps, Run and Guns are all about flow and momentum.
+
+The player character is almost always armed with a ranged weapon (or multiple power-ups) and must navigate side-scrolling levels at a quick pace. The challenge comes from handling three things at once: jumping over or through hazards, dodging a stream of enemy bullets, and precisely aiming your own shots—often all while running forward.
