@@ -1,1 +1,10 @@
-The art mood of the original Metal Slug is strictly based on the Dieselpunk and Military Retro-futurism categories. Unlike later games in the series, the first title focuses more on a "grounded" war atmosphere inspired by the 1940s, mixed with a Japanese anime aesthetic. This creates a world of industrial engineering, heavy tanks, and massive mechanical bosses.
+The art mood of the original Metal Slug is strictly based on the Dieselpunk and Military Retro-futurism categories. This first title focuses more on a "grounded" war atmosphere inspired by the 1940s, mixed with a Japanese anime aesthetic. This creates a world of industrial engineering, heavy tanks, and massive mechanical bosses.
+
+It had multiple differences with titles of the era, making it an iconic game and recognizable
+* **Handcrafted Pixel Art:** Unlike modern "low-res" filters, every pixel was drawn by hand. It uses advanced dithering to create realistic textures like shiny metal or slimy mud, making the art of this game with a really good quality.
+* **Fluid Animation:** Every explosion and character has many animation frames. This gives the game an organic flow in 16-bit.
+* **Coloring:** Back in the Neo Geo days, a sprite would usually have a limit of 15 different colors, in order to keep it simple and effective.
+
+![Metal Slug Flyer](images/Metal_Slug_arcade_flyer.jpg)
+
+ 
