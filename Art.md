@@ -8,4 +8,18 @@ It had multiple differences with titles of the era, making it an iconic game and
 ![Metal Slug Flyer](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20delantes.jpg) 
 ![Back part](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20detrass.jpg)
 
- 
+
+***
+
+
+# Concept Art
+Collection of images collected by original information of NeoGeo.
+
+![Tank 05](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/3.jpg) ![Tank 01](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/58.jpg) 
+![Tarma](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/illust19.jpg) 
+![Soldier](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/illust34.jpg)
+
+
+![Tank](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/77.jpg)
+![General View Machinery](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/69.jpg) 
+![Metal Heart](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/90.jpg)
