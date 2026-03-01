@@ -1,1 +1,1 @@
-r
+The art mood of the original Metal Slug is strictly based on the Dieselpunk and Military Retro-futurism categories. Unlike later games in the series, the first title focuses more on a "grounded" war atmosphere inspired by the 1940s, mixed with a Japanese anime aesthetic. This creates a world of industrial engineering, heavy tanks, and massive mechanical bosses.
