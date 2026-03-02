@@ -31,4 +31,5 @@ Collection of images collected by original information of NeoGeo.
 # Sprites
 
 Sprites were collected of the webpage Sprites Resource, you can check the sprites in this link [Sprites](https://github.com/polmrtn/Metal-Slug/tree/main/MetalSlug_SPRITES)
+![Marco sprite](https://github.com/polmrtn/Metal-Slug/blob/main/images/marco%20sprite%20example.gif)
 
