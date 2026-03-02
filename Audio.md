@@ -12,14 +12,10 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 
  
 2.	[The Military System (Operation Explanation, Ranking)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
-[1:02](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
-[1.76 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
-[8.76 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
+
  
 3.	[Barracks (Character Select)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/03.%2520Barracks%2520%2528Character%2520Select%2529.mp3)
-[0:36](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/03.%2520Barracks%2520%2528Character%2520Select%2529.mp3)
-[1.28 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/03.%2520Barracks%2520%2528Character%2520Select%2529.mp3)
-[6.13 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/03.%2520Barracks%2520%2528Character%2520Select%2529.mp3)
+
  
 4.	[Judgment (Stage 1-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/04.%2520Judgment%2520%2528Stage%25201-1%2529.mp3)
 [3:03](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/04.%2520Judgment%2520%2528Stage%25201-1%2529.mp3)
