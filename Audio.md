@@ -6,8 +6,7 @@ LINKS FOR LATER DO NOT DELETE
 
 https://vgmdb.net/search?q=metal+slug+1&type=
 
-
-https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack
+https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack
 
 # SOUNDTRACK
 
