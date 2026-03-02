@@ -5,8 +5,7 @@ It had multiple differences with titles of the era, making it an iconic game and
 * **Fluid Animation:** Every explosion and character has many animation frames. This gives the game an organic flow in 16-bit.
 * **Coloring:** Back in the Neo Geo days, a sprite would usually have a limit of 15 different colors, in order to keep it simple and effective.
 
-![Metal Slug Flyer](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20delantes.jpg)![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/ms1b%20delantes.jpg) ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/ms1b%20detrass.jpg)
-![Back part](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20detrass.jpg)
+
 
 
 ***
@@ -23,3 +22,7 @@ Collection of images collected by original information of NeoGeo.
 ![Tank](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/77.jpg)
 ![General View Machinery](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/69.jpg) 
 ![Metal Heart](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/90.jpg)
+
+# Flyers(instruction material)
+![Metal Slug Flyer](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20delantes.jpg)![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/ms1b%20delantes.jpg) ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/ms1b%20detrass.jpg)
+![Back part](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20detrass.jpg)
