@@ -7,17 +7,12 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 
 # SOUNDTRACK
 
-1.	[Title (Opening)] tutej (https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
+1.	[Title (Opening)] (https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
 
- 
 2.	[The Military System (Operation Explanation, Ranking)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
 
-DUPA
-
- 
 3.	[Barracks (Character Select)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/03.%2520Barracks%2520%2528Character%2520Select%2529.mp3)
 
- 
 4.	[Judgment (Stage 1-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/04.%2520Judgment%2520%2528Stage%25201-1%2529.mp3)
 
 5.	[Steel Beast 6Beats (Boss Theme A)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/05.%2520Steel%2520Beast%25206Beats%2520%2528Boss%2520Theme%2520A%2529.mp3)
