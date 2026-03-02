@@ -2,5 +2,5 @@
 * [HUD Analysis](#)
 * [UI Navigational Map](#)
 
-# Game Workflow # 
-### Start & Main menu ###
+## Game Workflow 
+## Start & Main menu 
