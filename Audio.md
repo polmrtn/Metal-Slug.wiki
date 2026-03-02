@@ -9,6 +9,9 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 
 	
 
+<html>
+<body>
+<!--StartFragment-->
 1. | Title (Opening) | 0:10 | 0.46 MB | 1.59 MB |   |  
 -- | -- | -- | -- | -- | -- | --
   | 2. | The Military System (Operation Explanation, Ranking) | 1:02 | 1.76 MB | 8.76 MB |   |  
@@ -30,7 +33,9 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
   | 18. | Carry Out (Stage Clear) | 0:08 | 0.40 MB | 2.91 MB |   |  
   | 19. | S.E. Collection
 
-1.	
+<!--EndFragment-->
+</body>
+</html>1.	
 [Title (Opening)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
 [0:10](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
 [0.46 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
