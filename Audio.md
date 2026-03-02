@@ -2,6 +2,10 @@ In the following link you can find the folder with the OST and sound effects in 
 
 #LINK#
 
+LINKS FOR LATER DO NOT DELETE
+
+https://vgmdb.net/search?q=metal+slug+1&type=
+
 
 https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack
 
