@@ -9,8 +9,7 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 
 1.	[Title (Opening)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
 [0:10](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
-[0.46 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
-[1.59 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
+
  
 2.	[The Military System (Operation Explanation, Ranking)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
 [1:02](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
