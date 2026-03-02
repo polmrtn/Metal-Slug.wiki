@@ -23,7 +23,7 @@ Collection of images collected by original information of NeoGeo.
 ![General View Machinery](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/69.jpg) 
 ![Metal Heart](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/90.jpg)
 
-# Flyers(instruction material)
+# Flyers(promotion material)
 ![Metal Slug Flyer](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20delantes.jpg)![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/ms1b%20delantes.jpg) ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/ms1b%20detrass.jpg)
 ![Back part](https://github.com/polmrtn/Metal-Slug/blob/github-page/images/ms1a%20detrass.jpg)
 
