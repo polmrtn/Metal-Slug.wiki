@@ -12,11 +12,9 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 
 2.	[The Military System (Operation Explanation, Ranking)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
  
-3.	
-[Main Theme from Metal Slug (Stage 1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/03.%2520Main%2520Theme%2520from%2520Metal%2520Slug%2520%2528Stage%25201%2529.mp3)
+3.	[Main Theme from Metal Slug (Stage 1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/03.%2520Main%2520Theme%2520from%2520Metal%2520Slug%2520%2528Stage%25201%2529.mp3)
 
-4.	
-[Steel Beast 5Beats (Boss Stage)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/04.%2520Steel%2520Beast%25205Beats%2520%2528Boss%2520Stage%2529.mp3)
+4.	[Steel Beast 5Beats (Boss Stage)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/04.%2520Steel%2520Beast%25205Beats%2520%2528Boss%2520Stage%2529.mp3)
 
 5.	[Carry Out (Stage Clear)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/05.%2520Carry%2520Out%2520%2528Stage%2520Clear%2529.mp3)
 
@@ -26,8 +24,7 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 
 8.	[Ridge 256 (Stage 4)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/08.%2520Ridge%2520256%2520%2528Stage%25204%2529.mp3)
 
-9.	
-[Gerhardt City (Stage 5)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/09.%2520Gerhardt%2520City%2520%2528Stage%25205%2529.mp3)
+9.	[Gerhardt City (Stage 5)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/09.%2520Gerhardt%2520City%2520%2528Stage%25205%2529.mp3)
 
 10.	[Final Attack (Stage 6)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/10.%2520Final%2520Attack%2520%2528Stage%25206%2529.mp3)
 
