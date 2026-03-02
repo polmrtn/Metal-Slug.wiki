@@ -8,6 +8,29 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 # SOUNDTRACK
 
 	
+
+1. | Title (Opening) | 0:10 | 0.46 MB | 1.59 MB |   |  
+-- | -- | -- | -- | -- | -- | --
+  | 2. | The Military System (Operation Explanation, Ranking) | 1:02 | 1.76 MB | 8.76 MB |   |  
+  | 3. | Barracks (Character Select) | 0:36 | 1.28 MB | 6.13 MB |   |  
+  | 4. | Judgment (Stage 1-1) | 3:03 | 5.97 MB | 25.04 MB |   |  
+  | 5. | Steel Beast 6Beats (Boss Theme A) | 2:09 | 3.85 MB | 18.16 MB |   |  
+  | 6. | Prehistoric Site (Stage 2-1) | 3:00 | 5.21 MB | 23.32 MB |   |  
+  | 7. | The Cenotaph (Stage 2-3) | 3:29 | 6.93 MB | 25.93 MB |   |  
+  | 8. | First Contact (Boss Theme B, Stage 6-2) | 2:46 | 4.62 MB | 22.20 MB |   |  
+  | 9. | Livin on the Deck (Stage 3-1) | 3:40 | 7.17 MB | 28.80 MB |   |  
+  | 10. | Assault Theme (Boss Theme C, Stage 6-1) | 4:19 | 8.31 MB | 34.52 MB |   |  
+  | 11. | Back to the China (Stage 4-1) | 3:15 | 6.18 MB | 25.60 MB |   |  
+  | 12. | New Godokin Street (Stage 5-1) | 1:58 | 3.70 MB | 16.45 MB |   |  
+  | 13. | Kiss in the Dark (Stage 5-2) | 2:21 | 4.95 MB | 19.66 MB |   |  
+  | 14. | Metamorphosis (Stage 5-3) | 3:13 | 5.48 MB | 18.88 MB |   |  
+  | 15. | Gravestone (Game Over) | 0:09 | 0.43 MB | 2.91 MB |   |  
+  | 16. | Final Attack (Stage 6-3) | 3:21 | 6.34 MB | 27.34 MB |   |  
+  | 17. | End Title Again (Final Performance) | 0:23 | 0.83 MB | 4.72 MB |   |  
+  | 18. | Carry Out (Stage Clear) | 0:08 | 0.40 MB | 2.91 MB |   |  
+  | 19. | S.E. Collection
+
+1.	
 [Title (Opening)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
 [0:10](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
 [0.46 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
@@ -117,8 +140,4 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
  
 19.	
 [S.E. Collection](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/19.%2520S.E.%2520Collection.mp3)
-
-
-
-
 ## AUDIO EFFECTS
