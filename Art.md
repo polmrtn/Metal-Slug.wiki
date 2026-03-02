@@ -31,5 +31,21 @@ Collection of images collected by original information of NeoGeo.
 # Sprites
 
 Sprites were collected of the webpage Sprites Resource, you can check the sprites in this link [Sprites](https://github.com/polmrtn/Metal-Slug/tree/main/MetalSlug_SPRITES)
+
+
 ![Marco sprite](https://github.com/polmrtn/Metal-Slug/blob/main/images/marco%20sprite%20example.gif)
 
+***
+# Level Maps
+Level Maps were collected of the webpage Sprites Resource, you can check the sprites in this link [Map](https://github.com/polmrtn/Metal-Slug/tree/main/MetalSlug_SPRITES/Backgrounds)
+
+
+![Boss 1](https://github.com/polmrtn/Metal-Slug/blob/main/images/map%20example.png)
+
+***
+
+``We don't own any of the information or images of this wiki. Metal Slug and all of the content used for the wiki is property of different authors of sprites resource web. Every piece of content is used and can be used by anyone for non-commercial projects.``
+
+
+
+***
