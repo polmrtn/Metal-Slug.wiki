@@ -98,3 +98,5 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 [2.91 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/18.%2520Carry%2520Out%2520%2528Stage%2520Clear%2529.mp3)
  
 19.	[S.E. Collection](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/19.%2520S.E.%2520Collection.mp3)
+
+## SOUND AND AUDIO EFFECTS
