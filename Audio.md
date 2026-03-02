@@ -8,6 +8,10 @@ https://vgmdb.net/search?q=metal+slug+1&type=
 
 https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack
 
+https://www.101soundboards.com/search/metal%20slug%20sound%20effects
+
+
+
 # SOUNDTRACK
 
 
