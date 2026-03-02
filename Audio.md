@@ -8,7 +8,6 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 # SOUNDTRACK
 
 	
-
 <html>
 <body>
 <!--StartFragment-->
@@ -145,4 +144,3 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
  
 19.	
 [S.E. Collection](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/19.%2520S.E.%2520Collection.mp3)
-## AUDIO EFFECTS
