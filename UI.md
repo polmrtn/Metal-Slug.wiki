@@ -1,4 +1,4 @@
-* [Game Workflow](#Game Workflow)
+* [Game Workflow](#Game-Workflow)
 * [HUD Analysis](#)
 * [UI Navigational Map](#)
 
