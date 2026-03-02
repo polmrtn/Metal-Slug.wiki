@@ -7,42 +7,105 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-sou
 
 # SOUNDTRACK
 
-1.	[Title (Opening)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/01.%2520Title%2520%2528Opening%2529.mp3)
+<html>
+<body>
+<!--StartFragment-->
+  | 1. | Title (Opening) ~ Nazca Logo | 0:26 | 0.91 MB | 2.77 MB |   |  
+-- | -- | -- | -- | -- | -- | -- | --
+  | 2. | The Military System (Operation Explanation, Ranking) | 1:01 | 2.01 MB | 8.19 MB |   |  
+  | 3. | Main Theme from Metal Slug (Stage 1) | 4:20 | 7.92 MB | 34.03 MB |   |  
+  | 4. | Steel Beast 5Beats (Boss Stage) | 2:21 | 4.65 MB | 19.45 MB |   |  
+  | 5. | Carry Out (Stage Clear) | 0:08 | 0.41 MB | 2.99 MB |   |  
+  | 6. | Inner Station (Stage 2) | 4:36 | 8.14 MB | 36.10 MB |   |  
+  | 7. | Assault Theme (Stage 3) | 4:26 | 8.50 MB | 35.31 MB |   |  
+  | 8. | Ridge 256 (Stage 4) | 3:16 | 6.06 MB | 26.00 MB |   |  
+  | 9. | Gerhardt City (Stage 5) | 3:20 | 5.98 MB | 27.17 MB |   |  
+  | 10. | Final Attack (Stage 6) | 3:51 | 7.16 MB | 30.99 MB |   |  
+  | 11. | End Title (Final Performance 1P) | 2:25 | 4.48 MB | 19.66 MB |   |  
+  | 12. | Hold You Still! (Final Performance 2P) | 2:59 | 5.48 MB | 23.45 MB |   |  
+  | 13. | Gravestone (Game Over) | 0:09 | 0.42 MB | 2.99 MB |   |  
+  | 14. | Hold You Still! (Vocal Version)
 
-2.	[The Military System (Operation Explanation, Ranking)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
-
-3.	[Barracks (Character Select)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/03.%2520Barracks%2520%2528Character%2520Select%2529.mp3)
-
-4.	[Judgment (Stage 1-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/04.%2520Judgment%2520%2528Stage%25201-1%2529.mp3)
-
-5.	[Steel Beast 6Beats (Boss Theme A)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/05.%2520Steel%2520Beast%25206Beats%2520%2528Boss%2520Theme%2520A%2529.mp3)
-
-6.	[Prehistoric Site (Stage 2-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/06.%2520Prehistoric%2520Site%2520%2528Stage%25202-1%2529.mp3)
-
-7.	[The Cenotaph (Stage 2-3)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/07.%2520The%2520Cenotaph%2520%2528Stage%25202-3%2529.mp3)
-
-8.	[First Contact (Boss Theme B, Stage 6-2)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/08.%2520First%2520Contact%2520%2528Boss%2520Theme%2520B%252C%2520Stage%25206-2%2529.mp3)
-
-9.	[Livin on the Deck (Stage 3-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/09.%2520Livin%2520on%2520the%2520Deck%2520%2528Stage%25203-1%2529.mp3)
-
-10.	[Assault Theme (Boss Theme C, Stage 6-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/10.%2520Assault%2520Theme%2520%2528Boss%2520Theme%2520C%252C%2520Stage%25206-1%2529.mp3)
-
-11.	[Back to the China (Stage 4-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/11.%2520Back%2520to%2520the%2520China%2520%2528Stage%25204-1%2529.mp3)
-
-12.	[New Godokin Street (Stage 5-1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/12.%2520New%2520Godokin%2520Street%2520%2528Stage%25205-1%2529.mp3)
-
-13.	[Kiss in the Dark (Stage 5-2)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/13.%2520Kiss%2520in%2520the%2520Dark%2520%2528Stage%25205-2%2529.mp3)
-
-14.	[Metamorphosis (Stage 5-3)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/14.%2520Metamorphosis%2520%2528Stage%25205-3%2529.mp3)
-
-15.	[Gravestone (Game Over)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/15.%2520Gravestone%2520%2528Game%2520Over%2529.mp3)
-
-16.	[Final Attack (Stage 6-3)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/16.%2520Final%2520Attack%2520%2528Stage%25206-3%2529.mp3)
-
-17.	[End Title Again (Final Performance)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/17.%2520End%2520Title%2520Again%2520%2528Final%2520Performance%2529.mp3)
-
-18.	[Carry Out (Stage Clear)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/18.%2520Carry%2520Out%2520%2528Stage%2520Clear%2529.mp3)
-
-19.	[S.E. Collection](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-2-original-soundtrack/19.%2520S.E.%2520Collection.mp3)
-
+<!--EndFragment-->
+</body>
+</html>1.	
+[Title (Opening) ~ Nazca Logo](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/01.%2520Title%2520%2528Opening%2529%2520~%2520Nazca%2520Logo.mp3)
+[0:26](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/01.%2520Title%2520%2528Opening%2529%2520~%2520Nazca%2520Logo.mp3)
+[0.91 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/01.%2520Title%2520%2528Opening%2529%2520~%2520Nazca%2520Logo.mp3)
+[2.77 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/01.%2520Title%2520%2528Opening%2529%2520~%2520Nazca%2520Logo.mp3)
+ 
+2.	
+[The Military System (Operation Explanation, Ranking)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
+[1:01](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
+[2.01 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
+[8.19 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
+ 
+3.	
+[Main Theme from Metal Slug (Stage 1)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/03.%2520Main%2520Theme%2520from%2520Metal%2520Slug%2520%2528Stage%25201%2529.mp3)
+[4:20](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/03.%2520Main%2520Theme%2520from%2520Metal%2520Slug%2520%2528Stage%25201%2529.mp3)
+[7.92 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/03.%2520Main%2520Theme%2520from%2520Metal%2520Slug%2520%2528Stage%25201%2529.mp3)
+[34.03 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/03.%2520Main%2520Theme%2520from%2520Metal%2520Slug%2520%2528Stage%25201%2529.mp3)
+ 
+4.	
+[Steel Beast 5Beats (Boss Stage)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/04.%2520Steel%2520Beast%25205Beats%2520%2528Boss%2520Stage%2529.mp3)
+[2:21](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/04.%2520Steel%2520Beast%25205Beats%2520%2528Boss%2520Stage%2529.mp3)
+[4.65 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/04.%2520Steel%2520Beast%25205Beats%2520%2528Boss%2520Stage%2529.mp3)
+[19.45 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/04.%2520Steel%2520Beast%25205Beats%2520%2528Boss%2520Stage%2529.mp3)
+ 
+5.	
+[Carry Out (Stage Clear)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/05.%2520Carry%2520Out%2520%2528Stage%2520Clear%2529.mp3)
+[0:08](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/05.%2520Carry%2520Out%2520%2528Stage%2520Clear%2529.mp3)
+[0.41 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/05.%2520Carry%2520Out%2520%2528Stage%2520Clear%2529.mp3)
+[2.99 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/05.%2520Carry%2520Out%2520%2528Stage%2520Clear%2529.mp3)
+ 
+6.	
+[Inner Station (Stage 2)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/06.%2520Inner%2520Station%2520%2528Stage%25202%2529.mp3)
+[4:36](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/06.%2520Inner%2520Station%2520%2528Stage%25202%2529.mp3)
+[8.14 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/06.%2520Inner%2520Station%2520%2528Stage%25202%2529.mp3)
+[36.10 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/06.%2520Inner%2520Station%2520%2528Stage%25202%2529.mp3)
+ 
+7.	
+[Assault Theme (Stage 3)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/07.%2520Assault%2520Theme%2520%2528Stage%25203%2529.mp3)
+[4:26](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/07.%2520Assault%2520Theme%2520%2528Stage%25203%2529.mp3)
+[8.50 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/07.%2520Assault%2520Theme%2520%2528Stage%25203%2529.mp3)
+[35.31 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/07.%2520Assault%2520Theme%2520%2528Stage%25203%2529.mp3)
+ 
+8.	
+[Ridge 256 (Stage 4)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/08.%2520Ridge%2520256%2520%2528Stage%25204%2529.mp3)
+[3:16](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/08.%2520Ridge%2520256%2520%2528Stage%25204%2529.mp3)
+[6.06 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/08.%2520Ridge%2520256%2520%2528Stage%25204%2529.mp3)
+[26.00 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/08.%2520Ridge%2520256%2520%2528Stage%25204%2529.mp3)
+ 
+9.	
+[Gerhardt City (Stage 5)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/09.%2520Gerhardt%2520City%2520%2528Stage%25205%2529.mp3)
+[3:20](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/09.%2520Gerhardt%2520City%2520%2528Stage%25205%2529.mp3)
+[5.98 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/09.%2520Gerhardt%2520City%2520%2528Stage%25205%2529.mp3)
+[27.17 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/09.%2520Gerhardt%2520City%2520%2528Stage%25205%2529.mp3)
+ 
+10.	
+[Final Attack (Stage 6)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/10.%2520Final%2520Attack%2520%2528Stage%25206%2529.mp3)
+[3:51](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/10.%2520Final%2520Attack%2520%2528Stage%25206%2529.mp3)
+[7.16 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/10.%2520Final%2520Attack%2520%2528Stage%25206%2529.mp3)
+[30.99 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/10.%2520Final%2520Attack%2520%2528Stage%25206%2529.mp3)
+ 
+11.	
+[End Title (Final Performance 1P)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/11.%2520End%2520Title%2520%2528Final%2520Performance%25201P%2529.mp3)
+[2:25](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/11.%2520End%2520Title%2520%2528Final%2520Performance%25201P%2529.mp3)
+[4.48 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/11.%2520End%2520Title%2520%2528Final%2520Performance%25201P%2529.mp3)
+[19.66 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/11.%2520End%2520Title%2520%2528Final%2520Performance%25201P%2529.mp3)
+ 
+12.	
+[Hold You Still! (Final Performance 2P)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/12.%2520Hold%2520You%2520Still%2521%2520%2528Final%2520Performance%25202P%2529.mp3)
+[2:59](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/12.%2520Hold%2520You%2520Still%2521%2520%2528Final%2520Performance%25202P%2529.mp3)
+[5.48 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/12.%2520Hold%2520You%2520Still%2521%2520%2528Final%2520Performance%25202P%2529.mp3)
+[23.45 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/12.%2520Hold%2520You%2520Still%2521%2520%2528Final%2520Performance%25202P%2529.mp3)
+ 
+13.	
+[Gravestone (Game Over)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/13.%2520Gravestone%2520%2528Game%2520Over%2529.mp3)
+[0:09](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/13.%2520Gravestone%2520%2528Game%2520Over%2529.mp3)
+[0.42 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/13.%2520Gravestone%2520%2528Game%2520Over%2529.mp3)
+[2.99 MB](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/13.%2520Gravestone%2520%2528Game%2520Over%2529.mp3)
+ 
+14.	
+[Hold You Still! (Vocal Version)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/14.%2520Hold%2520You%2520Still%2521%2520%2528Vocal%2520Version%2529.mp3)
 ## SOUND AND AUDIO EFFECTS
