@@ -7,7 +7,7 @@
     * [Level/Game Completed](#Level/Game-Completed)  
 
 * [HUD Analysis](#HUD-Analysis)
-* [Sprite Sheet](#You-can find-the-Sprite-Sheet-of-all-of-the-UI-elements-here)
+* [Sprite Sheet](#You-can-find-the-Sprite-Sheet-of-all-of-the-UI-elements-here)
 
 # Game Workflow  
  
