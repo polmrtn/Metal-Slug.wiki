@@ -7,7 +7,7 @@
     * [Level/Game Completed](#Level/Game-Completed)  
 
 * [HUD Analysis](#HUD-Analysis)
-* [UI Navigational Map](#UI-Navigational-Map)
+* [Sprite Sheet](#You-can find-the-Sprite-Sheet-of-all-of-the-UI-elements-here)
 
 # Game Workflow  
  
@@ -18,4 +18,4 @@
 
 # HUD Analysis  
 
-# UI Navigational Map  
+# You can find the Sprite Sheet of all of the UI elements here
