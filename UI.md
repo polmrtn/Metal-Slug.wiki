@@ -18,4 +18,4 @@
 
 # HUD Analysis  
 
-# You can find the Sprite Sheet of all of the UI elements here
+# [You can find the Sprite Sheet of all of the UI elements here](https://github.com/polmrtn/Metal-Slug/tree/main/images/UI)
