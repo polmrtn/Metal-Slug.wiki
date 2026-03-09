@@ -11,9 +11,10 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 
 ## STAGE 1
 | Sprites  | Name | Points | Description |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|          |      |        |
+| Content Cell  |   |      |
+
+| Content Cell  | Content Cell  |   |
 
 ## GAMEPLAY
 
