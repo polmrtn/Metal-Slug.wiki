@@ -22,9 +22,12 @@ Before inserting a coin, the game displays the **Neo-Geo system startup screen**
 If no coin is inserted, the game enters **attract mode**, where short gameplay demonstrations are shown.
 These scenes introduce the main characters, gameplay mechanics, and visual style of *Metal Slug*, encouraging players to start the game.
 
+<br clear="all">
 <a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro1-2.png" align="left" height="350" width="350" ></a>
 <a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro2.png" align="left" height="350" width="350" ></a>
 <a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro3.png" align="left" height="350" width="350" ></a>
+<br clear="all">
+<br clear="all">
 
 After inserting a coin, the **PRESS START** prompt becomes available, allowing the player to begin the game immediately.
 
