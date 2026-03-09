@@ -1,1 +1,14 @@
-f
+
+
+
+## NARRATIVE STRUCTURE
+
+
+## ANALYSIS OF EACH LEVEL
+
+
+## GAMEPLAY
+
+
+## CONTROLS
+
