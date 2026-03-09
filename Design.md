@@ -17,8 +17,8 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 
 | Sprites         | Name                  | Points                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-|    H     | Heavy Machine Gun   |   *     | Fires a rapid spread of bullets. While firing, the spread can be arced by moving the gun upwards and downwards.
-|    F     | Flame Shot          |   *      | Fires a stream of fire that burns through infantry. It is weak to enemy defenses and vehicles.
+|    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/H.png)    | Heavy Machine Gun   |   *     | Fires a rapid spread of bullets. While firing, the spread can be arced by moving the gun upwards and downwards.
+|    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/F.png)     | Flame Shot          |   *      | Fires a stream of fire that burns through infantry. It is weak to enemy defenses and vehicles.
 |    R     | Rocket Launcher         |   *      | Fires a rocket with slight homing properties. The trailing explosion deals extra damage.
 
 ### Items
@@ -66,8 +66,8 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 
 | Sprites         | Name                  | Points                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-|    H            | Heavy Machine Gun     |   *                                   | Fires a rapid spread of bullets. While firing, the spread can be arced by moving the gun upwards and downwards.
-|    F            | Flame Shot            |   *                                   | Fires a stream of fire that burns through infantry. It is weak to enemy defenses and vehicles.
+|    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/H.png)            | Heavy Machine Gun     |   *                                   | Fires a rapid spread of bullets. While firing, the spread can be arced by moving the gun upwards and downwards.
+|    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/F.png)            | Flame Shot            |   *                                   | Fires a stream of fire that burns through infantry. It is weak to enemy defenses and vehicles.
 |    R            | Rocket Launcher       |   *                                   | Fires a rocket with slight homing properties. The trailing explosion deals extra damage.
 |    S            | Rocket Launcher       |   *                                   | Fire a short ranged blast that deals massive damage to vehicles and sends infantry flying.  | 
 
