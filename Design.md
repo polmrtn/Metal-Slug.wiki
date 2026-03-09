@@ -42,7 +42,8 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |                       | Special Forces Soldier   |   300     | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
 |  first tank     | Grida-O   |   3000    | Drops 3 bombs in a row towards the player   |
 |  first helicopter     | R-Shobu   |   4000    | Lob cannon balls toward the player   |
-|  Boss     | Tetsuyuki   |   4000    | Shots toward the player also laser |     
+|  Boss     | Tetsuyuki   |   4000    | Shots toward the player also laser |  
+     
 ### Npc
 | Sprites         | Name                  | Points                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
