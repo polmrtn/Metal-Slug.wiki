@@ -1,4 +1,4 @@
-
+1. [Narrative structure](#narrative-structure)
 
 
 ## NARRATIVE STRUCTURE
