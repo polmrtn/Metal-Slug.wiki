@@ -17,6 +17,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |    R     | Rocket Launcher         |   *      | A weapon that fires small, slow moving rockets with great attack power. The rockets can adjust their trajectory somewhat to hit targets   |
 #Items
 | Sprites         | Name                  | Points                                | Description |
+| --------------- | --------------------- | ------------------------------------- | ----------- |
 |   Bomb Crate    | Bomb Crate  |   *     | Gives the player 10 throwable bombs   |
 |   Gasoline      | Gasoline    |  1000   | Gives points to the player            |
 |   Fish          | Fish        |  500    | Gives points to the player            |
