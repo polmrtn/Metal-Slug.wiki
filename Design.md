@@ -9,9 +9,9 @@ The story of _**Metal Slug**_ begins in 2028. General Donald Morden, a disillusi
 
 In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players mode) of the "Perefrine Falcons" squad are sent on a desperate mission. Their objective is to infiltrate enemy lines, recover the stolen Metal Slug, and put an end to Morden's rebellion before it is too late.
 
-## ANALYSIS OF EACH LEVEL
-| First Header  | Second Header |
-| ------------- | ------------- |
+## STAGE 1
+| Sprites  | Name | Points | Description |
+| ------------- | ------------- | 
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
