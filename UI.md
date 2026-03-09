@@ -47,7 +47,8 @@ During gameplay, interface elements remain visible to provide essential informat
 * ammunition,
 * available credits.
 
-![Gameplay Screen](https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/Gameplay%20Interface.png)
+<br clear="all">
+<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/Gameplay%20Interface.png" height="400" width="600" ></a>
 
 The interface is designed to minimize screen obstruction while maintaining constant player awareness.
 
