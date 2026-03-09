@@ -1,4 +1,7 @@
 1. [Narrative structure](#narrative-structure)
+2. [Analysis of each level](#analysis-of-each-level)
+3. [Gameplay](#gameplay)
+4. [Controls](#controls)
 
 
 ## NARRATIVE STRUCTURE
