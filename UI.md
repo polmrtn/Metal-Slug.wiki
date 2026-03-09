@@ -49,7 +49,7 @@ During gameplay, interface elements remain visible to provide essential informat
 
 <br clear="all">
 <p align="center">
-<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/Gameplay%20Interface.png" height="400" width="600" ></a>
+<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/Gameplay%20Interface.png" height="500" width="700" ></a>
 </p>
 <br clear="all">
 
