@@ -2,7 +2,9 @@
 
 
 ## NARRATIVE STRUCTURE
+The story of Metal Slug begins in 2028. General Donald MOrden, a disillusioned war hero, leads a violent global coup with his "Rebel Army," throwing the world into chaos. As a last hope, the Regular Army develops a powerful prototype tank called the "Metal Slug," but it is stolen by the rebels before it can be deployed.
 
+In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players mode) of the "Perefrine Falcons" squad are sent on a desperate mission. Their objective is to infiltrate enemy lines, recover the stolen Metal Slug, and put an end to Morden's rebellion before it is too late.
 
 ## ANALYSIS OF EACH LEVEL
 
