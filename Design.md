@@ -77,15 +77,15 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |   Crate         | Crate       |    *    | gives a random item or power up when destroyed|       |  
                                                      
 ### Enemies  
-| Sprites         | Name                  | Points                                | Description |
-| --------------- | --------------------- | ------------------------------------- | ----------- |
-|                 | Fanatic               |   100                                 | One of the most numerous and loyal Rebel Soldiers. They fight with improvised weapons (knives, firework rockets and even improvised rolling bombs) |
-|                       | Bazooka Soldier  |   100     | They usually take position in overhead points or behind cover in order to delay Regular Army troops. |
-|                       | Grenade Soldier   |   100     | Grenadiers carry backpacks full of grenades which they continuously lob at the enemy. If the player is too close, they will instead use their knife  |
-|                       | Rocket Diver   |   100     | They jump out of the water and send a rocket flying straight at the enemy, then dive again. They position themselves in medium-depth bodies of water, such as rivers, shores, and even down wells.  |
-|                       | Special Forces Soldier   |   300     | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
-|  first tank     | Grida-O   |   3000    | Drops 3 bombs in a row towards the player   |
-|  first helicopter     | R-Shobu   |   4000    | Lob cannon balls toward the player   |
+| Sprites          | Name                  | Points                                | Description |
+| ---------------  | --------------------- | ------------------------------------- | ----------- |
+|                  | Fanatic               |   100                                 | One of the most numerous and loyal Rebel Soldiers. They fight with improvised weapons (knives, firework rockets and even improvised rolling bombs)|
+|                  | Bazooka Soldier       |   100                                 | They usually take position in overhead points or behind cover in order to delay Regular Army troops. |
+|                  | Grenade Soldier       |   100                                 | Grenadiers carry backpacks full of grenades which they continuously lob at the enemy. If the player is too close, they will instead use their knife |
+|                  | Rocket Diver          |   100                                 | They jump out of the water and send a rocket flying straight at the enemy, then dive again. They position themselves in medium-depth bodies of water, such as rivers, shores, and even down wells.  |
+|                  |Special Forces Soldier |   300                                 | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
+|  first tank      | Grida-O               |   3000                                | Drops 3 bombs in a row towards the player   |
+|  first helicopter| R-Shobu               |   4000                                | Lob cannon balls toward the player   |
 |  Boss     | Tetsuyuki   |   4000    | Shots toward the player also laser |  
      
 ### Npc
