@@ -71,7 +71,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |   Bomb Crate    | Bomb Crate  |   *     | Gives the player 10 throwable bombs   |             |
 |   Gasoline      | Gasoline    |  1000   | Gives points to the player            |             |
 |   Fish          | Fish        |  500    | Gives points to the player            |             |
-|   pIG           | Pig         |  1000   | Gives points to the player            |             |
+|   Clock         | Clock        |  500   | Gives points to the player            |             |
 |   Plushy        | Plushy      |  5000   | Gives points to the player            |             |
 |   Barrel        | Barrel      |    *    | Explodes when destroyed               |             |
 |   Crate         | Crate       |    *    | gives a random item or power up when destroyed|       |  
@@ -81,8 +81,8 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 | ---------------  | --------------------- | ------------------------------------- | ----------- |
 |                  | Fanatic               |   100                                 | One of the most numerous and loyal Rebel Soldiers. They fight with improvised weapons (knives, firework rockets and even improvised rolling bombs)|
 |                  | Bazooka Soldier       |   100                                 | They usually take position in overhead points or behind cover in order to delay Regular Army troops. |
-|                  | Grenade Soldier       |   100                                 | Grenadiers carry backpacks full of grenades which they continuously lob at the enemy. If the player is too close, they will instead use their knife |
-|                  | Rocket Diver          |   100                                 | They jump out of the water and send a rocket flying straight at the enemy, then dive again. They position themselves in medium-depth bodies of water, such as rivers, shores, and even down wells.  |
+|                  | Grenade Soldier       |   100                                 | Granadiers carry backpacks full of grenades which they continuously lob at the enemy. If the player is too close, they will instead use their knife |
+|                  | Shielded Soldier      |   100                                 | Taking position at the front of a formation, they approach the player under the cover of their riot shields to slash at them with machetes. If above, below, or out of range of the player, they will fire at them with their pistols. They will often flee after they lose their shield. |
 |                  |Special Forces Soldier |   300                                 | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
 |  first tank      | Grida-O               |   3000                                | Drops 3 bombs in a row towards the player   |
 |  first helicopter| R-Shobu               |   4000                                | Lob cannon balls toward the player   |
