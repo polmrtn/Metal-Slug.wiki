@@ -19,7 +19,9 @@
 
 Before inserting a coin, the game displays the **Neo-Geo system startup screen**, indicating the arcade platform on which the game runs.
 
+<p align="center">
 <a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro.png" height="600" width="800" ></a>
+</p>
 <br clear="all">
 
 If no coin is inserted, the game enters **attract mode**, where short gameplay demonstrations are shown.
