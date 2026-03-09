@@ -24,7 +24,7 @@ These scenes introduce the main characters, gameplay mechanics, and visual style
 
 <br clear="all">
 <a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro1-2.png" align="left" height="400" width="400" ></a>
-<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro2.png" align="left" height="400" width="400" ></a>
+<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro2.png" align="right" height="400" width="400" ></a>
 <br clear="all">
 <a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/intro3.png" align="left" height="350" width="350" ></a>
 <br clear="all">
