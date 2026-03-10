@@ -47,3 +47,7 @@ The audio for Metal Slug is designed to provide high-intensity feedback for ever
 
 
 ## SOUND AND AUDIO EFFECTS
+
+1. file001 - Metal Slug
+
+2. 
