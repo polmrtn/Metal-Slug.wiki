@@ -109,4 +109,4 @@ The layout ensures fast readability during intense combat situations without dis
 
 You can find the sprite sheet containing all UI elements here:
 
-[UI Sprite Sheet](https://github.com/polmrtn/Metal-Slug/tree/main/images/UI)
+[UI Sprite Sheet](https://github.com/polmrtn/Metal-Slug/tree/main/images/UI/UI%20Sprint%20Sheet)
