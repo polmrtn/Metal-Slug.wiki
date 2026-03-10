@@ -27,7 +27,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche.png)| Plushy      |  5000   | Gives points to the player            
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player            |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/pig.png)| Pig         |  1000   | Gives points to the player            |
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/fish.png)| Fish        |  500    | Gives points to the player            |
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/crate%20(1)%20(1).png)        | Crate       |    *    | gives a random item or power up when destroyed    |
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/crate%20(1)%20(1).png)        | Crate       |    *    | Gives a random item or power up when destroyed    |
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs   |  
                                                      
 ### Enemies  
@@ -50,7 +50,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 ### Vehicles  
 | Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-| ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/metal-slug.png)  | Metal Slug   |   *   | e SV-001 is a light armored tank that features Vulcan guns and a cannon firing powerful shells. Pressing the secondary weapon button while crouching will instead use the player's grenades. Its sheer strength and weight can crush cars and knock infantry out of the way with ease despite its high agility.   |
+| ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/metal-slug.png)  | Metal Slug   |   *   | SV-001 is a light armored tank that features Vulcan guns and a cannon firing powerful shells. Pressing the secondary weapon button while crouching will instead use the player's grenades. Its sheer strength and weight can crush cars and knock infantry out of the way with ease despite its high agility.   |
 
 
 
