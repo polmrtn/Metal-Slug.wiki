@@ -40,7 +40,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/special%20soldier.png)| Special Forces Soldier   |   300     | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/grida-o.png)     | Grida-O   |   3000    | Drops 3 bombs in a row towards the player   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/r-shobu.png)     | R-Shobu   |   4000    | Lob cannon balls toward the player   |
-|  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/tetsuyuki.png)| Tetsuyuki   |   4000    | Shots toward the player also laser |  
+|  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/tetsuyuki.png)| Tetsuyuki   |   4000    | It has a laser cannon on one of its sides, which it uses to charge a straightforward laser beam that must be ducked, or to launch a ground wave that can be jumped. For the majority of time, it will fire bursts of arching energy shots aimed at the player, which can be easily dodged. It can be taken down with around 25 grenades. |  
      
 ### Npc
 | Sprites         | Name                  | Points                                | Description |
