@@ -96,7 +96,12 @@ Main HUD components include:
 
 The layout ensures fast readability during intense combat situations without distracting the player from gameplay.
 
-![HUD Breakdown]()
+
+<p align="center">
+<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/HUD_MS1.webp" height="600" width="800" ></a>
+</p>
+<br clear="all">
+
 
 ---
 
