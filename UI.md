@@ -98,7 +98,7 @@ The layout ensures fast readability during intense combat situations without dis
 
 
 <p align="center">
-<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/HUD_MS1.webp" height="600" width="800" ></a>
+<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/Zrzut%20ekranu%202026-03-10%20135448.png" height="600" width="800" ></a>
 </p>
 <br clear="all">
 
