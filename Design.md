@@ -95,8 +95,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/di-cokka.png)      | Di-Cokka               |   1200                                | Shoots 2 fire balls in a row towards the player   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/hammer-yang.png)| Hammer-Yang               |   4000                                | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/minibata.png) | Mini Bata               |   15000 | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
-
-| ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/hairbuster.png) | Hairbuster Riberts | 40000 |  
+| ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/hairbuster.png) | Hairbuster Riberts | 40000 |The Hairbuster Ribert's main attack method is to launch propelled missiles from the hidden mechanical arm, which have a number of patterns, such as going straightforward or making loops, from the bottom. It will also fly to the top-right corner of the screen, where it will drop a large amount of bombs that bounce on the train randomly|  
 
 
 
