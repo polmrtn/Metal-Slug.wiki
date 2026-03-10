@@ -73,7 +73,7 @@ After completing a mission, a transition screen briefly displays mission complet
 
 At the end of the game, score results are presented before returning to the main menu loop.
 
-![Mission Complete]()
+![Mission Complete](https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/kolokwia.png)
 
 ---
 
