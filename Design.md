@@ -45,8 +45,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 ### Npc
 | Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-|  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/prisoner.png)| Prisoner Of War  |   4000    |  Rescuing them will leave them walking about; tagging them often yields various bonus items and weapons. Some POWs even lend a hand to aid the player, which is mostly directly engaging the enemy. POWs are invulnerable to enemy and environmental damage.
-Tagging a number of prisoners gives the player a score bonus at the end of a mission. However, dying resets the counter back to zero and any support POWs will run away. POWs tagged throughout the game are counted for the Mission All Over screen. |     
+|  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/prisoner.png)| Prisoner Of War  |   4000    |  Rescuing them will leave them walking about; tagging them often yields various bonus items and weapons. Some POWs even lend a hand to aid the player, which is mostly directly engaging the enemy. POWs are invulnerable to enemy and environmental damage. Tagging a number of prisoners gives the player a score bonus at the end of a mission. However, dying resets the counter back to zero and any support POWs will run away. POWs tagged throughout the game are counted for the Mission All Over screen. |     
 
 ### Vehicles  
 | Sprites         | Name                  | Score                                 | Description |
