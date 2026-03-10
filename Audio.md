@@ -16,33 +16,33 @@ The audio for Metal Slug is designed to provide high-intensity feedback for ever
 # SOUNDTRACK
 
 
-1. Title (Opening) ~ Nazca Logo, 
+1. Title (Opening) ~ Nazca Logo. A short, punchy orchestral hit accompanied by the Nazca logo reveal
 
-2. The Military System (Operation Explanation, Ranking)
+2. The Military System (Operation Explanation, Ranking). A rhythmic, heavy march that signals the briefing phase.
  
-3. Main Theme from Metal Slug (Stage 1)
+3. Main Theme from Metal Slug (Stage 1). The iconic, high-energy rock track that kicks off the adventure.
 
-4. Steel Beast 5Beats (Boss Stage)
+4. Steel Beast 5Beats (Boss Stage). Intense, fast-paced metal used for major armored threats.
 
-5. Carry Out (Stage Clear)
+5. Carry Out (Stage Clear). A triumphant, short military fanfare played during the victory screen.
 
-6. Inner Station (Stage 2)
+6. Inner Station (Stage 2). High-tempo track with a focus on driving bass and electric guitar.
 
-7. Assault Theme (Stage 3)
+7. Assault Theme (Stage 3). A gritty, determined melody that builds tension during the climb.
 
-8. Ridge 256 (Stage 4)
+8. Ridge 256 (Stage 4). A fast, rhythmic track emphasizing forward momentum.
 
-9. Gerhardt City (Stage 5)
+9. Gerhardt City (Stage 5). A darker, more frantic theme for the urban warfare setting.
 
-10. Final Attack (Stage 6)
+10. Final Attack (Stage 6). The ultimate high-stakes anthem for the final push.
 
-11. End Title (Final Performance 1P)
+11. End Title (Final Performance 1P). Ending theme for single-player completion.
 
-12. Hold You Still! (Final Performance 2P)
+12. Hold You Still! (Final Performance 2P). Alternative ending theme when playing in co-op mode. 
 
-13. Gravestone (Game Over)
+13. Gravestone (Game Over). A somber, brief melody played upon player defeat.
 
-14. Hold You Still! (Vocal Version)
+14. Hold You Still! (Vocal Version). Extended vocal version of the ending theme used in soundtrack releases.
 
 
 
