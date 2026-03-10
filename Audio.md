@@ -1,6 +1,6 @@
 In the following link you can find the folder with the OST and sound effects in .wav and .ogg format.
 
-[text](url)
+[OST and audio files](https://github.com/polmrtn/Metal-Slug/tree/main/OST)
 
 The audio for Metal Slug is designed to provide high-intensity feedback for every player action. It utilizes a mix of MIDI-based hard rock/orchestral arrangements and high-fidelity sampled sound effects.
 
