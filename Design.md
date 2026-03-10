@@ -111,8 +111,201 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/metal-slug.png)  | Metal Slug SV-001     |   *                                   | SV-001 is a light armored tank that features Vulcan guns and a cannon firing powerful shells. Pressing the secondary weapon button while crouching will instead use the player's grenades. Its sheer strength and weight can crush cars and knock infantry out of the way with ease despite its high agility.   |
 
 `_We don't own any of the information or images of this wiki. Metal Slug and all of the content used for the wiki is property of different authors of metal slug wiki web. Every piece of content is used and can be used by anyone for non-commercial projects.: https://metalslug.fandom.com/wiki_`
+
 ## GAMEPLAY
 
+The gameplay is based on fast side-scrolling movement, shooting mechanics, and interaction with enemies and the environment. The player progresses through missions while eliminating enemies, avoiding hazards, rescuing hostages, and collecting weapons and score items.
+
+---
+
+### Core Game Rules
+
+The game follows several core rules that define how gameplay operates:
+
+- The player progresses through a level from the starting position to the mission end.
+- Enemies spawn throughout the level and attempt to attack the player.
+- The player normally dies from a single hit by enemy attacks or environmental hazards.
+- The player has a limited number of lives.
+- Weapons and items can be collected to increase combat effectiveness.
+- Hostages can be rescued to receive rewards such as weapons, grenades, or score bonuses.
+- Vehicles can be used to temporarily increase the player's survivability and firepower.
+- Each mission ends with a boss encounter that must be defeated to continue to the next mission.
+
+---
+
+### Game Objects
+
+Gameplay is implemented using several categories of objects that interact with each other during gameplay.
+
+---
+
+### Player Character
+
+The player character represents the controllable soldier. The player can move through the level, attack enemies, collect items, and interact with vehicles and hostages.
+
+Player abilities include:
+
+- Moving left and right
+- Jumping
+- Crouching
+- Shooting equipped weapons
+- Throwing grenades
+- Entering and exiting vehicles
+- Rescuing hostages
+- Collecting items and weapons
+
+Player attributes:
+
+| Attribute | Description |
+|---|---|
+| Health | The player normally dies after one hit |
+| Lives | Number of remaining attempts |
+| Weapon | Currently equipped weapon |
+| Grenades | Number of grenades available |
+| Score | Points accumulated during gameplay |
+
+---
+
+### Enemy Characters
+
+Enemy characters are non-player entities that attempt to stop the player’s progress.
+
+Enemy types include:
+
+- Infantry soldiers
+- Armored vehicles
+- Turrets
+- Aircraft
+- Boss units
+
+Enemy behaviors may include:
+
+- Patrolling an area
+- Attacking the player with weapons
+- Throwing grenades
+- Following scripted attack patterns
+- Appearing as part of scripted level events
+
+Enemies are destroyed when their health reaches zero.
+
+---
+
+### Hostages
+
+Hostages are neutral characters that can be rescued by the player. When a hostage is rescued, it rewards the player with items such as weapons, grenades, or score bonuses.
+
+Hostages are typically placed in specific areas of the level and become active when the player approaches them.
+
+---
+
+### Vehicles
+
+Vehicles act as temporary power-ups that provide additional protection and weapons.
+
+Vehicles allow the player to:
+
+- Use vehicle-mounted weapons
+- Absorb multiple enemy hits
+- Move through enemies and obstacles
+- Perform special actions such as jumping or crushing enemies
+
+Vehicles can be destroyed after taking enough damage. When a vehicle is destroyed, the player is ejected and continues on foot.
+
+---
+
+### Environment Objects
+
+Environment objects define the playable space and affect player movement and interactions.
+
+Environment elements include:
+
+- Terrain platforms
+- Walls and obstacles
+- Destructible scenery
+- Interactive objects
+- Mission triggers
+
+Environment objects may block movement, trigger enemy spawns, or reveal hidden items.
+
+---
+
+### Items and Score Objects
+
+Items provide gameplay advantages or increase the player's score.
+
+Items include:
+
+| Item | Effect |
+|---|---|
+| Heavy Machine Gun | Rapid-fire weapon |
+| Rocket Launcher | High-damage explosive weapon |
+| Grenade Supply | Increases grenade count |
+| Food Items | Increase score |
+| Medical Supplies | Restore vehicle durability |
+
+Items appear either in the level environment or as rewards from rescued hostages.
+
+---
+
+### Events and Actions
+
+Gameplay is driven by events that trigger actions in the game system.
+
+---
+
+### Player Events
+
+| Event | Trigger | Result |
+|---|---|---|
+| Player Move | Player input | Character position updates |
+| Player Shoot | Shoot input activated | Projectile object created |
+| Player Jump | Jump input activated | Character enters jump state |
+| Player Hit | Collision with enemy attack | Player loses a life |
+| Vehicle Enter | Player interacts with vehicle | Player enters vehicle |
+
+---
+
+### Enemy Events
+
+| Event | Trigger | Result |
+|---|---|---|
+| Enemy Spawn | Level script trigger | Enemy object appears |
+| Enemy Attack | AI condition met | Enemy fires projectile |
+| Enemy Defeated | Enemy health reaches zero | Enemy destroyed and score awarded |
+
+---
+
+### Item Events
+
+| Event | Trigger | Result |
+|---|---|---|
+| Item Spawn | Script or hostage reward | Item object appears |
+| Item Pickup | Player collision with item | Item effect applied to player |
+
+---
+
+### Mission Events
+
+| Event | Trigger | Result |
+|---|---|---|
+| Mission Start | Level begins | Player gains control |
+| Boss Spawn | End-of-level trigger | Boss battle begins |
+| Mission Complete | Boss defeated | Next mission loads |
+
+---
+
+### Game Loop
+
+The gameplay loop follows a repeating structure:
+
+1. Mission starts and the player gains control
+2. The player moves through the level environment
+3. Enemies spawn and attack the player
+4. The player defeats enemies and collects items
+5. Hostages are rescued for rewards
+6. The player reaches the boss encounter
+7. The boss is defeated
+8. The next mission begins
 
 ## CONTROLS
 
