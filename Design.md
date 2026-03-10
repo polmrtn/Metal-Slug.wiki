@@ -121,33 +121,47 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 | Key | Action | Description |
 |----|----|----|
 | Arrow Left / Right | Move | Moves the character left or right. |
-| Arrow Up | Aim Up / Enter Vehicle | Aims the weapon upward or allows the player to enter certain vehicles. |
-| Arrow Down | Crouch | Makes the character crouch to avoid enemy fire or shoot at lower targets. |
+| Arrow Up | Aim Up / Enter Vehicle | Aims the weapon upward or allows the player to enter vehicles. |
+| Arrow Down | Crouch | Makes the character crouch to avoid enemy fire or shoot low targets. |
 | Z | Shoot | Fires the currently equipped weapon. |
-| X | Jump | Makes the character jump to avoid obstacles or reach higher platforms. |
+| X | Jump | Makes the character jump. |
 | C | Grenade | Throws a grenade that deals area damage to enemies. |
 
 ### Gamepad Controls
 
 | Button | Action | Description |
 |----|----|----|
-| D-Pad / Left Stick | Move | Moves the character in the desired direction. |
-| Up (D-Pad / Stick) | Aim Up / Enter Vehicle | Aims upward or enters a nearby vehicle. |
-| Down (D-Pad / Stick) | Crouch | Allows the character to crouch. |
-| Button 1 (A / Cross) | Jump | Performs a jump action. |
-| Button 2 (B / Circle) | Shoot | Fires the current weapon. |
-| Button 3 (X / Square) | Grenade | Throws a grenade. |
+| Left Stick / D-Pad | Move | Moves the character in the desired direction. |
+| Up | Aim Up / Enter Vehicle | Aims upward or enters a nearby vehicle. |
+| Down | Crouch | Allows the character to crouch. |
+| A / Cross | Jump | Performs a jump action. |
+| B / Circle | Shoot | Fires the current weapon. |
+| X / Square | Grenade | Throws a grenade. |
+
+### Neo Geo Arcade Controls
+
+The original arcade version of **Metal Slug** was released for the **SNK Neo Geo MVS** system. Arcade cabinets used a standard control layout consisting of an **8-way joystick** and **four buttons labeled A, B, C, and D**. Metal Slug uses the first three buttons.
+
+| Control | Action | Description |
+|---|---|---|
+| Joystick Left / Right | Move | Moves the character left or right. |
+| Joystick Up | Aim Up | Aims the weapon upward. |
+| Joystick Down | Crouch | Makes the character crouch. |
+| Button A | Shoot | Fires the currently equipped weapon. |
+| Button B | Jump | Makes the character jump over obstacles or enemy attacks. |
+| Button C | Grenade | Throws a grenade that deals area damage. |
+| Button D | Not Used | This button is not used in Metal Slug. |
 
 ### Vehicle Controls
 
-When the player enters a vehicle such as the **SV-001 Metal Slug**, the controls remain mostly the same, but the vehicle’s weapons replace the character’s standard weapons.
+When the player enters a vehicle such as the **SV-001 Metal Slug**, the control scheme remains largely the same.
 
 | Control | Action |
-|----|----|
+|---|---|
 | Move | Drives the vehicle left or right |
-| Shoot | Fires the vehicle's main cannon or machine gun |
-| Grenade Button | Launches vehicle rockets (if available) |
-| Jump | Makes the vehicle jump (in vehicles that support jumping) |
+| Shoot | Fires the vehicle's main weapon |
+| Grenade Button | Launches vehicle missiles |
+| Jump | Makes the vehicle jump (when supported) |
 
-Controls may vary depending on the platform or emulator configuration.
+Controls may vary slightly depending on the platform or emulator configuration.
 
