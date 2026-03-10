@@ -24,12 +24,11 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 ### Items
 | Sprites         | Name                  | Points                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs   |
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player            |
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/fish.png)| Fish        |  500    | Gives points to the player            |
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/pig.png)| Pig         |  1000   | Gives points to the player            |
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche.png)| Plushy      |  5000   | Gives points to the player            
-|   Crate         | Crate       |    *    | gives a random item or power up when destroyed    |  
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player            |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/pig.png)| Pig         |  1000   | Gives points to the player            |
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/fish.png)| Fish        |  500    | Gives points to the player            |
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/crate.png)        | Crate       |    *    | gives a random item or power up when destroyed    |
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs   |  
                                                      
 ### Enemies  
 | Sprites         | Name                  | Points                                | Description |
@@ -74,13 +73,13 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 | Sprites         | Name                  | Points                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |           
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche.png)| Plushy      |  5000   | Gives points to the player            |             
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/fish.png)| Fish        |  500    | Gives points to the player            |
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/cuadro.png)| Frame        |  5000    | Gives points to the player            |
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs|
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player.   
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche_02.png)| Plushy      |  5000   | Gives points to the player.    
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/frog.png)| Frog |  5000   | Gives points to the player.    
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/cannedfood.png)|Canned Food|1000|Gives points to the player.
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player.   
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/fish.png)| Fish        |  500    | Gives points to the player            |
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs|
                                                      
 ### Enemies  
 | Sprites          | Name                  | Points                                | Description |
@@ -91,11 +90,12 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/shielded%20soldier.png)| Shielded Soldier      |   100                                 | Taking position at the front of a formation, they approach the player under the cover of their riot shields to slash at them with machetes. If above, below, or out of range of the player, they will fire at them with their pistols. They will often flee after they lose their shield. |
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/parachute.png)| Parachute Bazooka Soldier |   100                                 | These soldiers fall from the sky with a parachute while shooting the bazooka.  |
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/rocket%20diver.png)| Canon Diver | 100 | Found in water, they usually hide under bridges or cliffs, waiting to ambush enemy troops. They are armed with cannons.
+| ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/flying%20tara.png) | Flying Tara               |   500 | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/specialforces_shield.png)| Special Forces Shielded Soldier   |   500     | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/di-cokka.png)      | Di-Cokka               |   1200                                | Shoots 2 fire balls in a row towards the player   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/hammer-yang.png)| Hammer-Yang               |   4000                                | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/minibata.png) | Mini Bata               |   15000 | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
-| ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/flying%20tara.png) | Flying Tara               |   500 | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
+
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/hairbuster.png) | Hairbuster Riberts | 40000 |  
 
 
