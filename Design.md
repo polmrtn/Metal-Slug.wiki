@@ -15,14 +15,14 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 
 ### Power-Up  
 
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 |    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/H.png)    | Heavy Machine Gun   |   *     | Fires a rapid spread of bullets. While firing, the spread can be arced by moving the gun upwards and downwards.
 |    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/F.png)     | Flame Shot          |   *      | Fires a stream of fire that burns through infantry. It is weak to enemy defenses and vehicles.
 |    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/R.png)     | Rocket Launcher         |   *      | Fires a rocket with slight homing properties. The trailing explosion deals extra damage.
 
 ### Items
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche.png)| Plushy      |  5000   | Gives points to the player            
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player            |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/pig.png)| Pig         |  1000   | Gives points to the player            |
@@ -31,7 +31,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs   |  
                                                      
 ### Enemies  
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/rebel%20soldier.png)| Rebel Soldier|   100     | One of the most numerous and loyal Rebel Soldiers. They fight with improvised weapons (knives, firework rockets and even improvised rolling bombs) |
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/bazooka%20soldier.png)| Bazooka Soldier  |   100     | They usually take position in overhead points or behind cover in order to delay Regular Army troops. |
@@ -43,12 +43,14 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/tetsuyuki.png)| Tetsuyuki   |   4000    | It has a laser cannon on one of its sides, which it uses to charge a straightforward laser beam that must be ducked, or to launch a ground wave that can be jumped. For the majority of time, it will fire bursts of arching energy shots aimed at the player, which can be easily dodged. It can be taken down with around 25 grenades. |  
      
 ### Npc
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-|  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/prisoner.png)| Hyakutaro Ichimonji  |   4000    |  When rescued, they pull out an item from their pants to aid the player. Such drawn items include special |     
+|  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/prisoner.png)| Hyakutaro Ichimonji  |   4000    |  Rescuing them will leave them walking about; tagging them often yields various bonus items and weapons. Some POWs even lend a hand to aid the player, which is mostly directly engaging the enemy. POWs are invulnerable to enemy and environmental damage.
+
+Tagging a number of prisoners gives the player a score bonus at the end of a mission. However, dying resets the counter back to zero and any support POWs will run away. POWs tagged throughout the game are counted for the Mission All Over screen. |     
 
 ### Vehicles  
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/metal-slug.png)  | Metal Slug   |   *   | e SV-001 is a light armored tank that features Vulcan guns and a cannon firing powerful shells. Pressing the secondary weapon button while crouching will instead use the player's grenades. Its sheer strength and weight can crush cars and knock infantry out of the way with ease despite its high agility.   |
 
@@ -62,7 +64,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 
 ### Power-Up  
 
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 |    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/H.png)            | Heavy Machine Gun     |   *                                   | Fires a rapid spread of bullets. While firing, the spread can be arced by moving the gun upwards and downwards.
 |    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/F.png)            | Flame Shot            |   *                                   | Fires a stream of fire that burns through infantry. It is weak to enemy defenses and vehicles.
@@ -70,7 +72,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |    ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/S.png)            | Rocket Launcher       |   *                                   | Fire a short ranged blast that deals massive damage to vehicles and sends infantry flying.  | 
 
 ### Items
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |           
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche.png)| Plushy      |  5000   | Gives points to the player            |             
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/cuadro.png)| Frame        |  5000    | Gives points to the player            |
@@ -83,7 +85,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs|
                                                      
 ### Enemies  
-| Sprites          | Name                  | Points                                | Description |
+| Sprites          | Name                  | Score                                 | Description |
 | ---------------  | --------------------- | ------------------------------------- | ----------- |
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/rebel%20soldier.png)| Rebel soldier|   100                                 | One of the most numerous and loyal Rebel Soldiers. They fight with improvised weapons (knives, firework rockets and even improvised rolling bombs)|
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/bazooka%20soldier.png)| Bazooka Soldier       |   100                                 | They usually take position in overhead points or behind cover in order to delay Regular Army troops. |
@@ -102,12 +104,12 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 
    
 ### Npc
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/prisoner.png) | Hyakutaro Ichimonji   |   4000                                |  When rescued, they pull out an item from their pants to aid the player. Such drawn items include special |     
 
 ### Vehicles  
-| Sprites         | Name                  | Points                                | Description |
+| Sprites         | Name                  | Score                                 | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/metal-slug.png)  | Metal Slug SV-001     |   *                                   | SV-001 is a light armored tank that features Vulcan guns and a cannon firing powerful shells. Pressing the secondary weapon button while crouching will instead use the player's grenades. Its sheer strength and weight can crush cars and knock infantry out of the way with ease despite its high agility.   |
 
