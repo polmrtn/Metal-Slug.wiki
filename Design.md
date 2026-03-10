@@ -116,3 +116,38 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 
 ## CONTROLS
 
+### Keyboard Controls
+
+| Key | Action | Description |
+|----|----|----|
+| Arrow Left / Right | Move | Moves the character left or right. |
+| Arrow Up | Aim Up / Enter Vehicle | Aims the weapon upward or allows the player to enter certain vehicles. |
+| Arrow Down | Crouch | Makes the character crouch to avoid enemy fire or shoot at lower targets. |
+| Z | Shoot | Fires the currently equipped weapon. |
+| X | Jump | Makes the character jump to avoid obstacles or reach higher platforms. |
+| C | Grenade | Throws a grenade that deals area damage to enemies. |
+
+### Gamepad Controls
+
+| Button | Action | Description |
+|----|----|----|
+| D-Pad / Left Stick | Move | Moves the character in the desired direction. |
+| Up (D-Pad / Stick) | Aim Up / Enter Vehicle | Aims upward or enters a nearby vehicle. |
+| Down (D-Pad / Stick) | Crouch | Allows the character to crouch. |
+| Button 1 (A / Cross) | Jump | Performs a jump action. |
+| Button 2 (B / Circle) | Shoot | Fires the current weapon. |
+| Button 3 (X / Square) | Grenade | Throws a grenade. |
+
+### Vehicle Controls
+
+When the player enters a vehicle such as the **SV-001 Metal Slug**, the controls remain mostly the same, but the vehicle’s weapons replace the character’s standard weapons.
+
+| Control | Action |
+|----|----|
+| Move | Drives the vehicle left or right |
+| Shoot | Fires the vehicle's main cannon or machine gun |
+| Grenade Button | Launches vehicle rockets (if available) |
+| Jump | Makes the vehicle jump (in vehicles that support jumping) |
+
+Controls may vary depending on the platform or emulator configuration.
+
