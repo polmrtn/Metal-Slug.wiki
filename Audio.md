@@ -66,15 +66,15 @@ file008 - Mission Complete, Victory audio played after finishing a mission.
 
 file009 - OKAY
 
-file010 - Flame Shot
+file010 - Flame Shot, Item Pickup, voice triggered when collecting the [F] power-up.
 
-file011 - Heavy Machine Gun
+file011 - Heavy Machine Gun, Item Pickup, voice triggered when collecting the [H] power-up.
 
-file012 - Rocket Launcher
+file012 - Rocket Launcher, Item Pickup, voice triggered when collecting the [R] power-up.
 
-file013 - Shotgun
+file013 - Shotgun, Item Pickup, voice triggered when collecting the [S] power-up.
 
-file014 - Bingo
+file014 - Bingo, Secret Found, triggered when shooting a hidden background element for points.
 
 file015 - Game Over
 
