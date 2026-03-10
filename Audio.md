@@ -48,23 +48,23 @@ The audio for Metal Slug is designed to provide high-intensity feedback for ever
 
 ## SOUND AND AUDIO EFFECTS
 
-file001 - 
+file001 - Game Opening, deep voice announcing the game title
 
-file002
+file002 - Mission 1 Start, triggered sequentially at the start of each mission.
 
-file003
+file003 - Mission 2 Start
 
-file004
+file004 - Mission 3 Start
 
-file005
+file005 - Mission 4 Start
 
-file006
+file006 - Mission 5 Start
 
-file007
+file007 - Mission 6 Start
 
-file008
+file008 - Mission Complete, Victory audio played after finishing a mission.
 
-file009
+file009 - 
 
 file010
 
