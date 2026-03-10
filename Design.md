@@ -77,7 +77,8 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche_02.png)| Plushy      |  5000   | Gives points to the player.    
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/frog.png)| Frog |  5000   | Gives points to the player.    
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/cannedfood.png)|Canned Food|1000|Gives points to the player.
-|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player.   
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/gas.png)      | Gasoline    |  1000   | Gives points to the player.
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/pig.png)      | Pig    |  1000   | Gives points to the player.      
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/fish.png)| Fish        |  500    | Gives points to the player            |
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/Bomb%20Crate.png)    | Bomb Crate  |   *     | Gives the player 10 throwable bombs|
                                                      
