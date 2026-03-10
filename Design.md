@@ -39,7 +39,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/bazooka%20soldier.png)| Bazooka Soldier  |   100     | They usually take position in overhead points or behind cover in order to delay Regular Army troops. |
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/grenade%20soldier.png)| Grenade Soldier   |   100     | Grenadiers carry backpacks full of grenades which they continuously lob at the enemy. If the player is too close, they will instead use their knife  |
 |![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/rocket%20diver.png)| Rocket Diver   |   100     | They jump out of the water and send a rocket flying straight at the enemy, then dive again. They position themselves in medium-depth bodies of water, such as rivers, shores, and even down wells.  |
-|                       | Special Forces Soldier   |   300     | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
+|![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/special%20soldier.png)| Special Forces Soldier   |   300     | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/grida-o.png)     | Grida-O   |   3000    | Drops 3 bombs in a row towards the player   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/r-shobu.png)     | R-Shobu   |   4000    | Lob cannon balls toward the player   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/tetsuyuki.png)| Tetsuyuki   |   4000    | Shots toward the player also laser |  
@@ -74,7 +74,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 ### Items
 | Sprites         | Name                  | Points                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-|   Clock         | Clock       |  500   | Gives points to the player            |             
+|   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/clock.png)| Clock       |  500   | Gives points to the player            |             
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/peluche.png)| Plushy      |  5000   | Gives points to the player            |             
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/fish.png)| Fish        |  500    | Gives points to the player            |
 |   ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/cuadro.png)| Frame        |  5000    | Gives points to the player            |
@@ -93,7 +93,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 |                  | Canon Diver | 100 | Found in water, they usually hide under bridges or cliffs, waiting to ambush enemy troops. They are armed with cannons.
 |                       | Special Forces Shielded Soldier   |   500     | These soldiers wear yellow uniforms who specializes special operation. When killed, they will drop a weapon or a powerup that can be picked up by the player.  |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/di-cokka.png)      | Di-Cokka               |   1200                                | Shoots 2 fire balls in a row towards the player   |
-|  Hammer-Yang| Hammer-Yang               |   4000                                | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
+|  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/hammer-yang.png)| Hammer-Yang               |   4000                                | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
 |  ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/minibata.png) | Mini Bata               |   15000 | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/flying%20tara.png) | Flying Tara               |   500 | These boats were originally tourists boats used to ferry civilians around. They were captured by the Rebellion and converted into military use. “Whenever you see a Hammer-Yang, always assume that there are at least 30 enemies inside.”   |
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/hairbuster.png) | Hairbuster Riberts | 40000 |  
@@ -104,7 +104,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 ### Npc
 | Sprites         | Name                  | Points                                | Description |
 | --------------- | --------------------- | ------------------------------------- | ----------- |
-| Prisoner Of War | Hyakutaro Ichimonji   |   4000                                |  When rescued, they pull out an item from their pants to aid the player. Such drawn items include special |     
+| ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/prisoner.png) | Hyakutaro Ichimonji   |   4000                                |  When rescued, they pull out an item from their pants to aid the player. Such drawn items include special |     
 
 ### Vehicles  
 | Sprites         | Name                  | Points                                | Description |
