@@ -163,5 +163,5 @@ When the player enters a vehicle such as the **SV-001 Metal Slug**, the control 
 | Grenade Button | Launches vehicle missiles |
 | Jump | Makes the vehicle jump (when supported) |
 
-Controls may vary slightly depending on the platform or emulator configuration.
+`Controls may vary slightly depending on the platform or emulator configuration.`
 
