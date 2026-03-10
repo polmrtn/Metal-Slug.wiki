@@ -110,6 +110,7 @@ In response, elite soliders Marco Rossi and Tarma Roving(if you play 2 players m
 | --------------- | --------------------- | ------------------------------------- | ----------- |
 | ![alt](https://github.com/polmrtn/Metal-Slug/blob/main/images/sprites_png/metal-slug.png)  | Metal Slug SV-001     |   *                                   | SV-001 is a light armored tank that features Vulcan guns and a cannon firing powerful shells. Pressing the secondary weapon button while crouching will instead use the player's grenades. Its sheer strength and weight can crush cars and knock infantry out of the way with ease despite its high agility.   |
 
+_All of this info was extracted in this site: https://metalslug.fandom.com/wiki _
 ## GAMEPLAY
 
 
