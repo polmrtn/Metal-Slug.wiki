@@ -73,7 +73,11 @@ After completing a mission, a transition screen briefly displays mission complet
 
 At the end of the game, score results are presented before returning to the main menu loop.
 
-![Mission Complete](https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/kolokwia.png)
+<br clear="all">
+<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/kolokwia.png" align="left" height="400" width="400" ></a>
+<a href="url"><img src="https://github.com/polmrtn/Metal-Slug/blob/main/images/UI/kolokwia2.png" align="right" height="400" width="400" ></a>
+<br clear="all">
+<br clear="all">
 
 ---
 
