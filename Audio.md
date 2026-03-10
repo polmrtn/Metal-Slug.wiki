@@ -64,27 +64,27 @@ file007 - Mission 6 Start
 
 file008 - Mission Complete, Victory audio played after finishing a mission.
 
-file009 - 
+file009 - OKAY
 
-file010
+file010 - Flame Shot
 
-file011
+file011 - Heavy Machine Gun
 
-file012
+file012 - Rocket Launcher
 
-file013
+file013 - Shotgun
 
-file014
+file014 - Bingo
 
-file015
+file015 - Game Over
 
-file016
+file016 - Here We Go
 
-file017
+file017 - Let's Go
 
-file018
+file018 - Power Up
 
-file019
+file019 - Yah
 
-file020
+file020 - Yee Ha
 
