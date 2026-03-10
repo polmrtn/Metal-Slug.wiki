@@ -10,12 +10,13 @@ https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-sound
 
 https://www.101soundboards.com/search/metal%20slug%20sound%20effects
 
+The audio for Metal Slug is designed to provide high-intensity feedback for every player action. It utilizes a mix of MIDI-based hard rock/orchestral arrangements and high-fidelity sampled sound effects.
 
 
 # SOUNDTRACK
 
 
-1.	[Title (Opening) ~ Nazca Logo](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/01.%2520Title%2520%2528Opening%2529%2520~%2520Nazca%2520Logo.mp3)
+1.	[Title (Opening) ~ Nazca Logo]
 
 2.	[The Military System (Operation Explanation, Ranking)](https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack/02.%2520The%2520Military%2520System%2520%2528Operation%2520Explanation%252C%2520Ranking%2529.mp3)
  
