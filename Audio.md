@@ -2,14 +2,6 @@ In the following link you can find the folder with the OST and sound effects in 
 
 #LINK#
 
-LINKS FOR LATER DO NOT DELETE
-
-https://vgmdb.net/search?q=metal+slug+1&type=
-
-https://downloads.khinsider.com/game-soundtracks/album/metal-slug-original-soundtrack
-
-https://www.101soundboards.com/search/metal%20slug%20sound%20effects
-
 The audio for Metal Slug is designed to provide high-intensity feedback for every player action. It utilizes a mix of MIDI-based hard rock/orchestral arrangements and high-fidelity sampled sound effects.
 
 
