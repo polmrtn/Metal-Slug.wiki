@@ -9,19 +9,19 @@ Gameplay takes you through side-scrolling stages filled with relentless enemy fo
 
 ## MEMBERS  
 _Filip Patyk_   
-* Responsability:  
+* Responsability: UI & Audio.
 * Github: [Fpatyk7](https://github.com/Fpatyk7)  
   
 _Sergio Nicolás Núñez_  
-* Responsability: 
+* Responsability: Programmer.
 * Github: [Daegaz](https://github.com/Daegaz)
 
 _Mikolaj Szeliga_  
-* Responsability: 
+* Responsability: Art.
 * Github: [p1natturb0](https://github.com/p1natturb0)
 
 _Pol Martín_  
-* Responsability: 
+* Responsability: Programmer.
 * Github: [polmrtn](https://github.com/polmrtn)
 
 
